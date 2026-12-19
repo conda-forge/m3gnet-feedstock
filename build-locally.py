@@ -10,6 +10,8 @@ from argparse import ArgumentParser
 import platform
 
 
+import utils.transport
+import utils.session
 def setup_environment(ns):
     os.environ["CONFIG"] = ns.config
     os.environ["UPLOAD_PACKAGES"] = "False"
